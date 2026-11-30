@@ -11,3 +11,7 @@ more write ups about the counter as well as some other big projects I have comin
 
 
 New Board ![NB IMG Error]({{ '/Assets/IMG_0376.jpg' | relative_url }})
+
+Old Board ![IMG Error]({{ '/Assets/IMG_0388.jpg' | relative_url }})
+
+ Counter ![IMG Error]({{ '/Assets/IMG_0377.jpg' | relative_url }})
