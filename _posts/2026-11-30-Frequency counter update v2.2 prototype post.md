@@ -10,4 +10,4 @@ counter will have better looks besides a plain black case with no labels. This u
 more write ups about the counter as well as some other big projects I have coming in the summer of 27 (The long wait is because I will Be occupied until April/May).
 
 
-New Board ![NB IMG Error]({{ '/Assets/IMG_0376.HEIC' | relative_url }})
+New Board ![NB IMG Error]({{ '/Assets/IMG_0376.jpg' | relative_url }})
